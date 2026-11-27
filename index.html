@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محاسبه‌گر دستمزد کارشناسی رسمی دادگستری – تعرفه ۱۴۰۵</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mut:#6b6a64;--ac:#0f5c4d;--bd:#d9d6cc;--warn:#9a5b00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161715;--card:#202220;--tx:#ecebe5;--mut:#a3a199;--ac:#4fc3a6;--bd:#3a3c39;--warn:#e0a84a}}
+:root[data-theme="dark"]{--bg:#161715;--card:#202220;--tx:#ecebe5;--mut:#a3a199;--ac:#4fc3a6;--bd:#3a3c39;--warn:#e0a84a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.25rem;margin:.2em 0}h2{font-size:1rem;margin:0 0 .6em;color:var(--ac)}
+.s{color:var(--mut);font-size:.85rem}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:12px 0}
+label{display:block;font-size:.85rem;color:var(--mut);margin-top:6px}
+input,select{width:100%;box-sizing:border-box;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.it{border:1px dashed var(--bd);border-radius:10px;padding:10px;margin-bottom:10px}
+button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--ac);background:none;color:var(--ac);cursor:pointer}
+button.p{background:var(--ac);color:var(--bg)}
+.w{color:var(--warn);font-size:.85rem}
+table{width:100%;border-collapse:collapse;font-size:.9rem}td{padding:6px 4px;border-bottom:1px solid var(--bd)}td:last-child{text-align:left;white-space:nowrap}
+.tot td{font-weight:700;font-size:1.05rem;color:var(--ac);border-bottom:0}
+.ov{overflow-x:auto}
+:root{--hero:#0b4f6c;--c1:#2563eb;--c2:#d97706;--c3:#15803d;--c4:#7c3aed;--c5:#64748b;--red:#c62828;--sh:0 2px 10px rgba(0,0,0,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hero:#0f3d52;--c1:#60a5fa;--c2:#fbbf24;--c3:#4ade80;--c4:#a78bfa;--c5:#94a3b8;--red:#f87171;--sh:none}}
+:root[data-theme="dark"]{--hero:#0f3d52;--c1:#60a5fa;--c2:#fbbf24;--c3:#4ade80;--c4:#a78bfa;--c5:#94a3b8;--red:#f87171;--sh:none}
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--hero) 9%,var(--bg)) 0,var(--bg) 320px)}
+main>h1{margin:0;padding:20px 18px 6px;background:var(--hero);color:#fff;border-radius:18px 18px 0 0;font-size:1.35rem}
+main>h1::before{content:"\2696\FE0F  "}
+main>div.s:nth-of-type(1){margin:0 0 14px;padding:0 18px 18px;background:var(--hero);color:rgba(255,255,255,.82);border-radius:0 0 18px 18px;box-shadow:var(--sh)}
+.c{border-radius:16px;box-shadow:var(--sh);border-inline-start:6px solid var(--c5)}
+.c h2{font-size:1.08rem;margin-bottom:.8em}
+main>div.c:nth-of-type(2){border-inline-start-color:var(--c1);background:color-mix(in srgb,var(--c1) 5%,var(--card))}
+main>div.c:nth-of-type(2) h2{color:var(--c1)}
+main>div.c:nth-of-type(3){border-inline-start-color:var(--c2);background:color-mix(in srgb,var(--c2) 6%,var(--card))}
+main>div.c:nth-of-type(3) h2{color:var(--c2)}
+main>div.c:nth-of-type(4){border-inline-start-color:var(--c3);background:color-mix(in srgb,var(--c3) 6%,var(--card))}
+main>div.c:nth-of-type(4) h2{color:var(--c3)}
+main>div.c:nth-of-type(5){border-inline-start-color:var(--c4);background:color-mix(in srgb,var(--c4) 6%,var(--card))}
+main>div.c:nth-of-type(5) h2{color:var(--c4)}
+main>div.c:nth-of-type(7){border-inline-start-color:var(--hero);background:color-mix(in srgb,var(--hero) 8%,var(--card))}
+label{font-weight:600;color:var(--tx);opacity:.8}
+input,select{font-size:16px;min-height:44px;border-width:1.5px;border-radius:10px}
+input:focus,select:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--c1) 35%,transparent);border-color:var(--c1)}
+input.m{border-color:var(--c2);background:color-mix(in srgb,var(--c2) 9%,var(--bg));font-weight:700;letter-spacing:.5px}
+#items select{border-color:var(--c1);background:color-mix(in srgb,var(--c1) 7%,var(--bg))}
+.it{border:1.5px dashed var(--c1);border-radius:12px;background:color-mix(in srgb,var(--c1) 4%,var(--card))}
+.it button{border-color:var(--red);color:var(--red);min-height:38px}
+#items+button{background:var(--c1);border-color:var(--c1);color:#fff;font-weight:700;min-height:44px}
+.c button.p{background:var(--c4);border-color:var(--c4);color:#fff;font-weight:700;min-height:44px}
+button{border-radius:10px}
+td:last-child{font-weight:700}
+.tot td{background:color-mix(in srgb,var(--c3) 16%,var(--card));color:var(--c3);font-size:1.2rem;padding:12px 10px;border-top:2px solid var(--c3)}
+#warn:not(:empty){background:color-mix(in srgb,var(--red) 10%,var(--card));border:1.5px solid var(--red);color:var(--red);padding:10px 12px;border-radius:10px;margin-top:12px;font-weight:600}
+#exp{border-color:var(--c4)!important}
+#cps{color:var(--c3);font-weight:700}
+@media (max-width:480px){main{padding:10px}.c{padding:12px}}
+</style>
+</head>
+<body>
+<main>
+<h1>محاسبه‌گر دستمزد کارشناسی رسمی دادگستری</h1>
+<div class="s">بر اساس فصل اول (کلیات) تعرفه کارشناسان رسمی دادگستری – مصوب ۱۴۰۵ (مواد ۱ تا ۱۴ و تبصره‌ها)</div>
+
+<div class="c"><h2>۱. واحد پول و موضوعات کارشناسی</h2>
+<label>واحد ورودی و خروجی</label>
+<select id="unit"><option value="r">ریال</option><option value="t">تومان</option></select>
+<div id="items" style="margin-top:10px"></div>
+<button onclick="add()">+ افزودن موضوع کارشناسی</button>
+<div class="s" style="margin-top:8px">در صورت ارجاع چند موضوع به یک کارشناس، مجموع دستمزد موضوعات اضافه حداکثر تا پنج برابر مورد اول (بزرگ‌ترین) و در هر حال کل دستمزد حداکثر ۳٬۰۰۰٬۰۰۰٬۰۰۰ ریال محاسبه می‌شود (ماده ۱۱).</div></div>
+
+<div class="c"><h2>۲. تعدیل‌ها و هزینه‌های جانبی</h2>
+<div class="g">
+<div><label>درصد انجام کار تا زمان انصراف/منتفی شدن اجرا (ماده ۵)</label><input id="part" type="number" min="1" max="100" value="100"></div>
+<div><label>کاهش به‌علت عدم استطاعت مالی متقاضی، حداکثر ۵۰٪ (ماده ۲ تبصره ۲)</label><input id="red" type="number" min="0" max="50" value="0"></div>
+<div><label>ماموریت خارج از شهر محل اقامت؟ (ماده ۶)</label><select id="mt"><option value="0">خیر</option><option value="7500000">داخل استان (روزانه ۷٬۵۰۰٬۰۰۰ ریال)</option><option value="15000000">خارج از استان (روزانه ۱۵٬۰۰۰٬۰۰۰ ریال)</option></select></div>
+<div><label>تعداد روز ماموریت</label><input id="md" inputmode="numeric" value="0"></div>
+<div><label>هزینه ترجمه رسمی مستندات خارجی – در صورت عدم ارائه ترجمه توسط متقاضی (ماده ۱۲)</label><input id="tr" inputmode="numeric" value="0"></div>
+</div></div>
+
+<div class="c"><h2>نتیجه</h2><div class="ov" id="out"></div><div id="warn" class="w"></div></div>
+
+<div class="c"><h2>شرح مرحله‌به‌مرحله محاسبات (قابل کپی)</h2>
+<textarea id="exp" readonly rows="16" style="width:100%;box-sizing:border-box;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;line-height:1.9"></textarea>
+<div style="margin-top:8px"><button class="p" onclick="cp()">کپی شرح محاسبات</button> <span id="cps" class="s"></span></div></div>
+
+<div class="c s"><h2>نکات و مفروضات</h2>
+۱) پله‌های ماده ۱۱ و ۱۳ نسبت به «مازاد» هر پله و به‌صورت تجمعی بر مبنای دستمزد مقطوع ۲۰٬۰۰۰٬۰۰۰ ریال محاسبه شده است؛ نرخ پله «پانصد تا هزار میلیارد» در متن ۰٫۰۳۱ درصد خوانده شده است.<br>
+۲) سقف ۱٬۳۵۰٬۰۰۰٬۰۰۰ ریال بر مبلغ جدول ماده ۱۱ اعمال می‌شود و ضرایب افزایشی تبصره‌ها پس از آن و در محدوده سقف ۳٬۰۰۰٬۰۰۰٬۰۰۰ ریال اعمال می‌شود.<br>
+۳) ماده ۱۴: ۲۰٬۰۰۰٬۰۰۰ ریال به‌اضافه ۱۰٪ برای هر سال اضافه تصویر و ۴۰٪ برای هر مورد متصل اضافی (محاسبه بر مبنای همان ۲۰ میلیون ریال).<br>
+۴) هزینه آزمایش‌ها (ماده ۸) و ایاب‌وذهاب درون‌شهری (ماده ۶ تبصره ۳) به عهده متقاضی است و در این مبلغ لحاظ نشده است. ارزیابی سال‌های گذشته بر اساس ارزش روز انجام می‌شود (ماده ۱۰).<br>
+۵) هزینه ایاب‌وذهاب، اقامت و مأموریت خارج از کشور (ماده ۶ تبصره‌های ۱ و ۲) بر اساس دستورالعمل و نرخ ارز مرکزی جداگانه تعیین می‌شود.<br>
+۶) این ابزار کمکی است؛ مبنای نهایی، تعرفه رسمی و نظر مقام قضایی/کانون یا مرکز است. دستمزد علی‌الحساب باید قبل از اقدام واریز شود (ماده ۴).</div>
+<div class="c" style="text-align:center"><div class="s">تهیه‌کننده اپ</div><div style="font-weight:700;color:var(--ac)">دکتر مجتبی علیزاده</div><div class="s">کارشناس رسمی دادگستری، رشته راه و ساختمان</div></div>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const D=s=>(s||'').replace(/[۰-۹]/g,c=>c.charCodeAt(0)-1776).replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[^\d]/g,'');
+const TY={val:['ارزیابی و ارزش‌گذاری (ماده ۱۱)','ارزش موضوع کارشناسی'],
+cf:['بررسی اختلاف قراردادها / کنترل صورت‌وضعیت – کل قرارداد (ماده ۱۱ تبصره ۳، +۱۰۰٪)','مبلغ قرارداد (به‌روز شده با شاخص تعدیل بانک مرکزی)'],
+cp:['بررسی بخشی از مفاد قرارداد / تخلف / تأخیر (ماده ۱۱ تبصره ۳، +۵۰٪)','مبلغ قرارداد (به‌روز شده)'],
+nt:['ارزش‌گذاری دارایی نامشهود مانند برند (ماده ۱۱ تبصره ۴، +۵۰٪)','ارزش دارایی'],
+rent:['تعیین اجاره‌بها / اجرت‌المثل (ماده ۱۳)','اجاره ماهانه (آخرین سال مورد درخواست)'],
+air:['تفسیر عکس هوایی و تصاویر ماهواره‌ای (ماده ۱۴)','تعداد سال‌های اضافه تصاویر'],
+oth:['موارد تعیین‌نشده – بررسی فنی، نقائص و... (ماده ۹)','دستمزد پیشنهادی (۲۰ تا ۱۰۰ میلیون ریال)'],
+ev:['تأمین دلیل (ماده ۷)','دستمزد تعیین‌شده توسط مقام ارجاع‌کننده (حداقل ۲۰ میلیون ریال)']};
+const MUL={cf:2,cp:1.5,nt:1.5};
+const T=[[5e8,0],[1e9,.0045],[5e9,.004],[3e10,.002],[1.5e11,.0012],[5e11,.0009],[1e12,.00031],[2e12,.00023],[4e12,.000185],[Infinity,.00015]];
+const R=[[1e8,0],[5e8,.25],[1e9,.15],[Infinity,.06]];
+const G=s=>{const d=D(String(s==null?'':s));return d?Number(d).toLocaleString('en-US'):''};
+let items=[{t:'val',v:'',w:''}];
+const U=()=>$('unit').value==='t'?10:1;
+const fmt=n=>Math.round(n/U()).toLocaleString('fa-IR')+($('unit').value==='t'?' تومان':' ریال');
+function steps(v,tb,base){let f=base,lo=tb[0][0];for(let i=1;i<tb.length;i++){if(v>lo)f+=(Math.min(v,tb[i][0])-lo)*tb[i][1];lo=tb[i][0];}return f}
+function add(){items.push({t:'val',v:'',w:''});draw()}
+function del(i){items.splice(i,1);if(!items.length)items.push({t:'val',v:'',w:''});draw()}
+function draw(){
+$('items').innerHTML=items.map((it,i)=>`<div class="it"><label>نوع موضوع ${i+1}</label>
+<select onchange="items[${i}].t=this.value;draw()">${Object.keys(TY).map(k=>`<option value="${k}"${k==it.t?' selected':''}>${TY[k][0]}</option>`).join('')}</select>
+<label>${TY[it.t][1]}</label><input class="m" data-i="${i}" data-k="v" inputmode="numeric" autocomplete="off" value="${G(it.v)}">
+${it.t=='air'?`<label>تعداد موارد متصل اضافی (هر مورد ۴۰٪)</label><input class="m" data-i="${i}" data-k="w" inputmode="numeric" autocomplete="off" value="${it.w}">`:''}
+${items.length>1?`<button style="margin-top:8px" onclick="del(${i})">حذف</button>`:''}</div>`).join('');
+calc()}
+function calc(){
+const u=U(),w=[],rows=[];const MIN=2e7,CAP=3e9;
+const fees=items.map((it,i)=>{
+let v=(+D(String(it.v))||0),f=0,n='';
+const inp=['air'].includes(it.t)?v:v*u;
+if(['val','cf','cp','nt'].includes(it.t)){
+ if(inp>=5e13)w.push(`موضوع ${i+1}: ارزش ۵۰ هزار میلیارد ریال یا بیشتر است؛ مبلغ را شورای عالی کارشناسان و مرکز با رعایت سقف ۳٬۰۰۰٬۰۰۰٬۰۰۰ ریال تعیین می‌کنند (ماده ۱۱ تبصره ۱).`);
+ let b=steps(inp,T,MIN);if(b>1.35e9){b=1.35e9;n='سقف ۱٫۳۵ میلیارد ریال'}
+ f=b*(MUL[it.t]||1);if(f>CAP){f=CAP;n='سقف ۳ میلیارد ریال'}
+ if(MUL[it.t])n=(n?n+' | ':'')+`پایه ${fmt(b)} × ${MUL[it.t]}`;
+}else if(it.t=='rent'){f=Math.min(steps(inp,R,MIN),9e8);n='سقف ۹۰۰ میلیون ریال'}
+else if(it.t=='air'){const e=+D(String(it.w))||0;f=MIN*(1+.1*inp+.4*e);n=`۲۰ میلیون × (۱ + ۰٫۱×${inp} + ۰٫۴×${e})`}
+else if(it.t=='oth'){f=Math.min(Math.max(inp,MIN),1e8);n='بین ۲۰ تا ۱۰۰ میلیون ریال'}
+else{f=Math.max(inp,MIN);n='حداقل ۲۰ میلیون ریال'}
+rows.push([`موضوع ${i+1}: ${TY[it.t][0].split('(')[0].trim()}`,f,n]);return f});
+const s=[...fees].sort((a,b)=>b-a);let rest=s.slice(1).reduce((a,b)=>a+b,0),sub=s[0]||0,t=sub;
+if(s.length>1){if(rest>5*s[0]){rest=5*s[0];w.push('مجموع موضوعات اضافه به پنج برابر مورد اول محدود شد.')}t+=rest}
+if(t>CAP){t=CAP;w.push('سقف ۳٬۰۰۰٬۰۰۰٬۰۰۰ ریال برای یک کارشناس در یک موضوع اعمال شد.')}
+const pct=Math.min(Math.max(+D($('part').value)||100,1),100);
+let a=t,L=[];
+if(pct<100){a=Math.max(t*pct/100,MIN);L.push([`دستمزد متناسب با کار انجام‌شده (${pct.toLocaleString('fa-IR')}٪، ماده ۵)`,a,'حداقل ۲۰ میلیون ریال'])}
+const rd=Math.min(+D($('red').value)||0,50);
+if(rd>0){const b=a;a=Math.max(a*(1-rd/100),MIN);L.push([`کاهش ${rd.toLocaleString('fa-IR')}٪ به‌علت عدم استطاعت (ماده ۲ تبصره ۲)`,a,`از ${fmt(b)}؛ نه کمتر از حداقل`])}
+const md=+D($('md').value)||0,ms=+$('mt').value*md,tr=(+D($('tr').value)||0)*u;
+const tot=a+ms+tr;
+let h='<table>'+rows.map(r=>`<tr><td>${r[0]}<div class="s">${r[2]}</div></td><td>${fmt(r[1])}</td></tr>`).join('');
+h+=`<tr><td>جمع دستمزد کارشناسی (پس از سقف‌ها)</td><td>${fmt(t)}</td></tr>`;
+h+=L.map(r=>`<tr><td>${r[0]}<div class="s">${r[2]}</div></td><td>${fmt(r[1])}</td></tr>`).join('');
+if(ms)h+=`<tr><td>فوق‌العاده ماموریت (${md.toLocaleString('fa-IR')} روز، ماده ۶)</td><td>${fmt(ms)}</td></tr>`;
+if(tr)h+=`<tr><td>هزینه ترجمه رسمی (ماده ۱۲)</td><td>${fmt(tr)}</td></tr>`;
+h+=`<tr class="tot"><td>مبلغ قابل پرداخت</td><td>${fmt(tot)}</td></tr></table>`;
+$('out').innerHTML=h;$('warn').innerHTML=w.join('<br>');
+const iv=it=>(+D(String(it.v))||0)*(it.t=='air'?1:u);
+const br=(v,tb,b)=>{let X=[`  دستمزد مقطوع پایه: ${fmt(b)}`],lo=tb[0][0],f=b;for(let i=1;i<tb.length;i++){if(v>lo){const hi=Math.min(v,tb[i][0]),x=(hi-lo)*tb[i][1];f+=x;X.push(`  پله از ${fmt(lo)} تا ${fmt(hi)}: ${fmt(hi-lo)} × ${(tb[i][1]*100).toLocaleString('fa-IR')}٪ = ${fmt(x)}`)}lo=tb[i][0]}X.push(`  جمع بر اساس جدول: ${fmt(f)}`);return X};
+const X=['شرح محاسبات دستمزد کارشناسی (تعرفه کارشناسان رسمی دادگستری ۱۴۰۵ – فصل اول)','واحد: '+($('unit').value=='t'?'تومان':'ریال'),''];
+items.forEach((it,i)=>{const v=iv(it),f=fees[i];X.push(`موضوع ${i+1}: ${TY[it.t][0]}`);
+if(['val','cf','cp','nt'].includes(it.t)){X.push(`  ${TY[it.t][1]}: ${fmt(v)}`);X.push(...br(v,T,MIN));if(steps(v,T,MIN)>1.35e9)X.push('  اعمال سقف جدول: '+fmt(1.35e9));if(MUL[it.t])X.push(`  اعمال ضریب ${MUL[it.t].toLocaleString('fa-IR')} (تبصره ماده ۱۱)`);if(f>=CAP)X.push('  اعمال سقف کل: '+fmt(CAP))}
+else if(it.t=='rent'){X.push(`  ${TY.rent[1]}: ${fmt(v)}`);X.push(...br(v,R,MIN));if(steps(v,R,MIN)>9e8)X.push('  اعمال سقف ماده ۱۳: '+fmt(9e8))}
+else if(it.t=='air'){const e=+D(String(it.w))||0;X.push(`  دستمزد پایه ${fmt(MIN)} × (۱ + ۰٫۱ × ${v.toLocaleString('fa-IR')} سال + ۰٫۴ × ${e.toLocaleString('fa-IR')} مورد متصل)`)}
+else if(it.t=='oth')X.push(`  مبلغ پیشنهادی ${fmt(v)} در بازه ${fmt(MIN)} تا ${fmt(1e8)}`);
+else X.push(`  مبلغ تعیین‌شده ${fmt(v)}، حداقل ${fmt(MIN)}`);
+X.push(`  دستمزد این موضوع: ${fmt(f)}`,'')});
+X.push('جمع‌بندی:',`  موضوع اصلی (بزرگ‌ترین): ${fmt(s[0]||0)}`);
+if(s.length>1)X.push(`  موضوعات اضافه (حداکثر ۵ برابر مورد اول = ${fmt(5*s[0])}): ${fmt(rest)}`);
+X.push(`  جمع دستمزد کارشناسی پس از اعمال سقف ${fmt(CAP)}: ${fmt(t)}`);
+L.forEach(l=>X.push(`  ${l[0]}: ${fmt(l[1])} (${l[2]})`));
+if(ms)X.push(`  فوق‌العاده ماموریت: ${md.toLocaleString('fa-IR')} روز × ${fmt(+$('mt').value)} = ${fmt(ms)}`);
+if(tr)X.push(`  هزینه ترجمه رسمی: ${fmt(tr)}`);
+X.push('',`مبلغ قابل پرداخت: ${fmt(tot)}`);
+$('exp').value=X.join('\n')}
+function cp(){const el=$('exp'),m=$('cps');el.select();const ok=()=>{m.textContent='کپی شد ✓'},no=()=>{try{document.execCommand('copy')?ok():m.textContent='متن انتخاب شد؛ با Ctrl+C کپی کنید'}catch(x){m.textContent='متن انتخاب شد؛ با Ctrl+C کپی کنید'}};
+try{navigator.clipboard.writeText(el.value).then(ok,no)}catch(x){no()}}
+$('unit').onchange=calc;['part','red','mt','md','tr'].forEach(i=>$(i).oninput=calc);
+$('tr').classList.add('m');
+document.addEventListener('input',e=>{const el=e.target;if(!el.classList||!el.classList.contains('m'))return;const d=D(el.value);el.value=G(d);if(el.dataset.i!==undefined){items[+el.dataset.i][el.dataset.k]=d}calc()});
+draw();
+</script>
+</body>
+</html>
